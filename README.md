@@ -1,12 +1,42 @@
 # ARGUS
 
-A local-first OSINT analysis workstation for preserving source documents, reviewing
-machine proposals and producing traceable analytical assessments. Evidence stays on
-your machine. Source observations, analyst interpretation and unresolved contradictions
-remain distinct throughout the workflow.
+**A local-first OSINT analysis workstation that keeps every analytical judgment traceable
+to the evidence behind it.**
 
-Collect documents -> review entities -> explore connections -> reconstruct events ->
-assess evidence -> export a report -> back up the workspace.
+## Why ARGUS exists
+
+Open-source investigations often fail in quiet ways. A report gets cited, but nobody can
+find the exact passage later. A software tool proposes a connection, and it ends up in the
+final product without anyone checking it. Two sources disagree, and the disagreement
+disappears because a clean narrative is easier to write.
+
+ARGUS is built to prevent those failures. Original documents are preserved and hashed.
+Machine-extracted entities, relationships and dates are proposals until an analyst reviews
+them. Contradictions stay visible until they are actually resolved. Reports include only
+reviewed findings, each with a citation back to its source.
+
+Everything runs on the analyst's own machine with no cloud services, so it works fully
+offline.
+
+### Analytic standards
+
+The design draws on the tradecraft standards in Intelligence Community Directive 203
+(*Analytic Standards*):
+
+| Tradecraft standard | How ARGUS supports it |
+| --- | --- |
+| Describe the quality and credibility of sources | Preserved originals with hashes, analyst-assigned reliability, recorded extraction limits |
+| Express and explain uncertainties | Confidence recorded as analyst judgment with reasoning; vague dates stay unresolved instead of being guessed |
+| Distinguish information from assumptions and judgments | Source observations, analyst interpretations and claims are stored and displayed separately |
+| Incorporate analysis of alternatives | Contradicting evidence is attached to claims and conflicts stay open until reviewed |
+| Explain change or consistency of judgments | Reports are unchangeable snapshots, so you can compare assessments over time |
+| Use effective visual information | Reviewed relationship graph, chronological timeline and map with uncertainty radii |
+
+ARGUS is a personal research project. It is not accredited for classified use and does
+not claim to comply with any directive.
+
+**Workflow:** collect documents → review entities → explore connections → reconstruct
+events → assess evidence → export a report → back up the workspace.
 
 ## Example investigation
 
